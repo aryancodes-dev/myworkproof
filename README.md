@@ -1,17 +1,17 @@
 <div align="center">
 
-# 🛡️ MyWorkProof
+<h1>🛡️ MyWorkProof</h1>
 
-### *"I wrote this code myself" — process report*
+<h3><em>"I wrote this code myself" — process report</em></h3>
 
-**Watch a file while you work, get timestamped snapshots and a 1-page growth report to attach with your assignment.**
+<p><strong>Watch a file while you work, get timestamped snapshots and a 1-page growth report to attach with your assignment.</strong></p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-aryancodes--dev-181717?style=for-the-badge&logo=github)](https://github.com/aryancodes-dev/myworkproof)
-[![Python](https://img.shields.io/badge/Python-100%25-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/aryancodes-dev/myworkproof)
-[![Local Only](https://img.shields.io/badge/100%25_Local-No_Upload_No_Account-36D6C5?style=for-the-badge)](https://github.com/aryancodes-dev/myworkproof)
-[![No Dependencies](https://img.shields.io/badge/Dependencies-None-FFD700?style=for-the-badge)](https://github.com/aryancodes-dev/myworkproof)
+<a href="https://github.com/aryancodes-dev/myworkproof"><img src="https://img.shields.io/badge/GitHub-aryancodes--dev-181717?style=for-the-badge&amp;logo=github" alt="GitHub"></a>
+<a href="https://github.com/aryancodes-dev/myworkproof"><img src="https://img.shields.io/badge/Python-100%25-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></a>
+<a href="https://github.com/aryancodes-dev/myworkproof"><img src="https://img.shields.io/badge/100%25_Local-No_Upload_No_Account-36D6C5?style=for-the-badge" alt="Local Only"></a>
+<a href="https://github.com/aryancodes-dev/myworkproof"><img src="https://img.shields.io/badge/Dependencies-None-FFD700?style=for-the-badge" alt="No Dependencies"></a>
 
-**Python, no dependencies. Local only — no upload, no account.**
+<p><strong>Python, no dependencies. Local only — no upload, no account.</strong></p>
 
 </div>
 
