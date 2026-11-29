@@ -128,8 +128,8 @@ myworkproof/
 
 <div align="center">
 
-### 💜 *Made by Aryan Kumar Shah — Aspiring Software Developer*
+<h3>💜 <em>Made by Aryan Kumar Shah — Aspiring Software Developer</em></h3>
 
-### 🛡️ *Write it yourself. Prove it honestly.*
+<h3>🛡️ <em>Write it yourself. Prove it honestly.</em></h3>
 
 </div>
